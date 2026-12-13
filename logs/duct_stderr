@@ -1,0 +1,77 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:16:24,069 [    INFO] Validating 56 files
+2026-12-13 06:16:24,340 [    INFO] [1/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable5.mp4: OK
+2026-12-13 06:16:24,409 [    INFO] [2/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable3.mp4: OK
+2026-12-13 06:16:24,484 [    INFO] [3/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable2.mp4: OK
+2026-12-13 06:16:24,557 [    INFO] [4/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable4.mp4: OK
+2026-12-13 06:16:24,631 [    INFO] [5/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable9.mp4: OK
+2026-12-13 06:16:24,702 [    INFO] [6/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable8.mp4: OK
+2026-12-13 06:16:24,777 [    INFO] [7/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable7.mp4: OK
+2026-12-13 06:16:24,849 [    INFO] [8/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable1.mp4: OK
+2026-12-13 06:16:24,919 [    INFO] [9/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable6.mp4: OK
+2026-12-13 06:16:24,993 [    INFO] [10/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable5.mp4: OK
+2026-12-13 06:16:25,065 [    INFO] [11/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable0.mp4: OK
+2026-12-13 06:16:25,137 [    INFO] [12/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable11.mp4: OK
+2026-12-13 06:16:25,204 [    INFO] [13/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable1.mp4: OK
+2026-12-13 06:16:25,278 [    INFO] [14/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable5.mp4: OK
+2026-12-13 06:16:25,350 [    INFO] [15/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable3.mp4: OK
+2026-12-13 06:16:25,425 [    INFO] [16/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable2.mp4: OK
+2026-12-13 06:16:25,496 [    INFO] [17/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable4.mp4: OK
+2026-12-13 06:16:25,569 [    INFO] [18/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable9.mp4: OK
+2026-12-13 06:16:25,640 [    INFO] [19/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable8.mp4: OK
+2026-12-13 06:16:25,709 [    INFO] [20/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable7.mp4: OK
+2026-12-13 06:16:25,780 [    INFO] [21/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable1.mp4: OK
+2026-12-13 06:16:25,849 [    INFO] [22/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable6.mp4: OK
+2026-12-13 06:16:25,924 [    INFO] [23/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable5.mp4: OK
+2026-12-13 06:16:25,996 [    INFO] [24/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable0.mp4: OK
+2026-12-13 06:16:26,068 [    INFO] [25/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable11.mp4: OK
+2026-12-13 06:16:26,141 [    INFO] [26/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable1.mp4: OK
+2026-12-13 06:16:26,215 [    INFO] [27/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable5.mp4: OK
+2026-12-13 06:16:26,288 [    INFO] [28/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable3.mp4: OK
+2026-12-13 06:16:26,360 [    INFO] [29/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable2.mp4: OK
+2026-12-13 06:16:26,440 [    INFO] [30/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable4.mp4: OK
+2026-12-13 06:16:26,515 [    INFO] [31/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable9.mp4: OK
+2026-12-13 06:16:26,587 [    INFO] [32/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable8.mp4: OK
+2026-12-13 06:16:26,658 [    INFO] [33/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable7.mp4: OK
+2026-12-13 06:16:26,729 [    INFO] [34/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable6.mp4: OK
+2026-12-13 06:16:26,805 [    INFO] [35/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable5.mp4: OK
+2026-12-13 06:16:26,878 [    INFO] [36/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable3.mp4: OK
+2026-12-13 06:16:26,951 [    INFO] [37/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable2.mp4: OK
+2026-12-13 06:16:27,028 [    INFO] [38/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable4.mp4: OK
+2026-12-13 06:16:27,100 [    INFO] [39/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable9.mp4: OK
+2026-12-13 06:16:27,170 [    INFO] [40/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable7.mp4: OK
+2026-12-13 06:16:27,242 [    INFO] [41/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable6.mp4: OK
+2026-12-13 06:16:27,319 [    INFO] [42/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable5.mp4: OK
+2026-12-13 06:16:27,391 [    INFO] [43/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable3.mp4: OK
+2026-12-13 06:16:27,461 [    INFO] [44/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable2.mp4: OK
+2026-12-13 06:16:27,530 [    INFO] [45/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable4.mp4: OK
+2026-12-13 06:16:27,599 [    INFO] [46/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable9.mp4: OK
+2026-12-13 06:16:27,667 [    INFO] [47/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable8.mp4: OK
+2026-12-13 06:16:27,734 [    INFO] [48/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable7.mp4: OK
+2026-12-13 06:16:27,804 [    INFO] [49/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable6.mp4: OK
+2026-12-13 06:16:27,874 [    INFO] [50/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable5.mp4: OK
+2026-12-13 06:16:27,949 [    INFO] [51/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable3.mp4: OK
+2026-12-13 06:16:28,021 [    INFO] [52/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable2.mp4: OK
+2026-12-13 06:16:28,100 [    INFO] [53/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable4.mp4: OK
+2026-12-13 06:16:28,172 [    INFO] [54/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable9.mp4: OK
+2026-12-13 06:16:28,238 [    INFO] [55/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable7.mp4: OK
+2026-12-13 06:16:28,306 [    INFO] [56/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable6.mp4: OK
+2026-12-13 06:16:28,308 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 56
+By severity:
+  INFO: 56
+By validator:
+  dandi: 56
+By standard:
+  DANDI-LAYOUT: 56
+2026-12-13 06:16:28,308 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.16.21Z-3894.log
+2026-12-13 06:16:29,149 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.16.29Z-6477.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
