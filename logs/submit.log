@@ -1,0 +1,211 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-18T13:13:58+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-18T13:13:58+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001782 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001782 --output ./derivatives bash './code/run.sh' '.' '001782' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001782/draft/dandiset.yaml?versionId=TFl_Lns4bmRucK2CzdMA9SzEmF1EtCx.'"...
+2026-12-18T13:13:58+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001782 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable3.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable2.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable4.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable7.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable8.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable6.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable9.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable2.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable3.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable6.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable7.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable4.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable1.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable9.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable3.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable2.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable4.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable6.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable7.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable9.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable8.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable1.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable3.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable2.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable4.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable6.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable7.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable8.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable9.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable2.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable3.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable4.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable6.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable7.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable9.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable1.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable2.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable3.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable4.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable8.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable7.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable6.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable9.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable1.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable11.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable11.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001782/001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable5.mp4 (file) [registered URL]
+action summary:
+  fromkey (ok: 56)
+Registered 56 of 56 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001782 (--missing-file-content=stream, -J 8) ===
+2026-12-18 13:14:05,884 [    INFO] Validating 56 files
+2026-12-18 13:14:06,120 [    INFO] [1/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable0.mp4: OK
+2026-12-18 13:14:06,181 [    INFO] [2/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable11.mp4: OK
+2026-12-18 13:14:06,242 [    INFO] [3/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable5.mp4: OK
+2026-12-18 13:14:06,307 [    INFO] [4/56] m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable1.mp4: OK
+2026-12-18 13:14:06,373 [    INFO] [5/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable3.mp4: OK
+2026-12-18 13:14:06,435 [    INFO] [6/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable8.mp4: OK
+2026-12-18 13:14:06,497 [    INFO] [7/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable2.mp4: OK
+2026-12-18 13:14:06,559 [    INFO] [8/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable6.mp4: OK
+2026-12-18 13:14:06,620 [    INFO] [9/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable7.mp4: OK
+2026-12-18 13:14:06,685 [    INFO] [10/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable5.mp4: OK
+2026-12-18 13:14:06,746 [    INFO] [11/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable4.mp4: OK
+2026-12-18 13:14:06,807 [    INFO] [12/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable9.mp4: OK
+2026-12-18 13:14:06,869 [    INFO] [13/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable1.mp4: OK
+2026-12-18 13:14:06,934 [    INFO] [14/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable0.mp4: OK
+2026-12-18 13:14:06,997 [    INFO] [15/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable11.mp4: OK
+2026-12-18 13:14:07,060 [    INFO] [16/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable5.mp4: OK
+2026-12-18 13:14:07,120 [    INFO] [17/56] 001782/m1_lesion_data/mouse/stroke_expt/s2t/moseq_data/all/2024_07_02-22_23_34/grid_movies/syllable1.mp4: OK
+2026-12-18 13:14:07,187 [    INFO] [18/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable3.mp4: OK
+2026-12-18 13:14:07,253 [    INFO] [19/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable8.mp4: OK
+2026-12-18 13:14:07,317 [    INFO] [20/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable2.mp4: OK
+2026-12-18 13:14:07,378 [    INFO] [21/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable6.mp4: OK
+2026-12-18 13:14:07,444 [    INFO] [22/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable7.mp4: OK
+2026-12-18 13:14:07,505 [    INFO] [23/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable5.mp4: OK
+2026-12-18 13:14:07,567 [    INFO] [24/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable4.mp4: OK
+2026-12-18 13:14:07,632 [    INFO] [25/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable9.mp4: OK
+2026-12-18 13:14:07,695 [    INFO] [26/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid_movies/syllable1.mp4: OK
+2026-12-18 13:14:07,765 [    INFO] [27/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable3.mp4: OK
+2026-12-18 13:14:07,830 [    INFO] [28/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable8.mp4: OK
+2026-12-18 13:14:07,893 [    INFO] [29/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable2.mp4: OK
+2026-12-18 13:14:07,956 [    INFO] [30/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable6.mp4: OK
+2026-12-18 13:14:08,017 [    INFO] [31/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable7.mp4: OK
+2026-12-18 13:14:08,078 [    INFO] [32/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable5.mp4: OK
+2026-12-18 13:14:08,143 [    INFO] [33/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable4.mp4: OK
+2026-12-18 13:14:08,207 [    INFO] [34/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable9.mp4: OK
+2026-12-18 13:14:08,275 [    INFO] [35/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable3.mp4: OK
+2026-12-18 13:14:08,338 [    INFO] [36/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable2.mp4: OK
+2026-12-18 13:14:08,401 [    INFO] [37/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable6.mp4: OK
+2026-12-18 13:14:08,464 [    INFO] [38/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable7.mp4: OK
+2026-12-18 13:14:08,530 [    INFO] [39/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable5.mp4: OK
+2026-12-18 13:14:08,595 [    INFO] [40/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable4.mp4: OK
+2026-12-18 13:14:08,657 [    INFO] [41/56] m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable9.mp4: OK
+2026-12-18 13:14:08,725 [    INFO] [42/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable3.mp4: OK
+2026-12-18 13:14:08,790 [    INFO] [43/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable8.mp4: OK
+2026-12-18 13:14:08,858 [    INFO] [44/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable2.mp4: OK
+2026-12-18 13:14:08,924 [    INFO] [45/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable6.mp4: OK
+2026-12-18 13:14:08,988 [    INFO] [46/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable7.mp4: OK
+2026-12-18 13:14:09,056 [    INFO] [47/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable5.mp4: OK
+2026-12-18 13:14:09,120 [    INFO] [48/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable4.mp4: OK
+2026-12-18 13:14:09,184 [    INFO] [49/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/post_lesion/syllable9.mp4: OK
+2026-12-18 13:14:09,249 [    INFO] [50/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable3.mp4: OK
+2026-12-18 13:14:09,314 [    INFO] [51/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable2.mp4: OK
+2026-12-18 13:14:09,380 [    INFO] [52/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable6.mp4: OK
+2026-12-18 13:14:09,442 [    INFO] [53/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable7.mp4: OK
+2026-12-18 13:14:09,505 [    INFO] [54/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable5.mp4: OK
+2026-12-18 13:14:09,568 [    INFO] [55/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable4.mp4: OK
+2026-12-18 13:14:09,633 [    INFO] [56/56] 001782/m1_lesion_data/mouse/stroke_expt/s2/moseq_data/all/2024_06_27-21_12_28/grid/pre_lesion/syllable9.mp4: OK
+2026-12-18 13:14:09,635 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 56
+By severity:
+  INFO: 56
+By validator:
+  dandi: 56
+By standard:
+  DANDI-LAYOUT: 56
+2026-12-18 13:14:09,636 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.14.03Z-3850.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-18 13:14:10,345 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.14.10Z-6432.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001782/001782/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001782/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-18T13:14:13+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001782 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001782 --output ./derivatives bash './code/run.sh' '.' '001782' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001782/draft/dandiset.yaml?versionId=TFl_Lns4bmRucK2CzdMA9SzEmF1EtCx.'
+Log files location: ./logs/duct_
+Wall Clock Time: 14.892 sec
+Memory Peak Usage (RSS): 652.0 MB
+Memory Average Usage (RSS): 235.0 MB
+Virtual Memory Peak Usage (VSZ): 5.0 GB
+Virtual Memory Average Usage (VSZ): 2.5 GB
+Memory Peak Percentage: 3.70%
+Memory Average Percentage: 1.19%
+CPU Peak Usage: 417.10%
+Average CPU Usage: 107.69%
+
